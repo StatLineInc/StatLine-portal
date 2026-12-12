@@ -1,19 +1,20 @@
 {
   "metadata": {
-    "id": "eba.teams",
-    "title": "EBA Teams (GP + form weighted)",
+    "id": "sample.teams",
+    "title": "Synthetic Basketball Teams (GP + form weighted)",
     "version": "4.0.0",
-    "author": "StatLine, EBA",
+    "author": "StatLine, Inc.",
+    "dataset": "SAMPLE/sample_teams.csv",
     "aliases": [
-      "eba_power",
-      "eba_t",
-      "ebat",
-      "eba_team"
-    ],
-    "dataset": "EBA_Elevate302/eba_s1_teams.csv"
+      "sample_teams",
+      "sample_power",
+      "sample_t",
+      "samplet",
+      "sample_team"
+    ]
   },
   "files": [
-    "dataset/EBA_Elevate302/eba_s1_teams.csv",
+    "dataset/SAMPLE/sample_teams.csv",
     "metadata.yaml",
     "runner.py",
     "schema/sections/buckets.yaml",
@@ -34,7 +35,7 @@
     "weights"
   ],
   "datasets": [
-    "EBA_Elevate302/eba_s1_teams.csv"
+    "SAMPLE/sample_teams.csv"
   ],
   "runnable": true
 }

@@ -1,19 +1,19 @@
 {
   "metadata": {
-    "id": "eba.players",
-    "title": "EBA/Elevate302 Players",
+    "id": "sample.players",
+    "title": "Synthetic Basketball Players",
     "version": "4.0.0",
-    "author": "StatLine, EBA",
+    "author": "StatLine, Inc.",
     "aliases": [
-      "eba_player",
-      "eba",
-      "ebap",
-      "eba_p"
+      "sample_player",
+      "sample_players",
+      "samplep",
+      "sample_p"
     ],
-    "dataset": "EBA_Elevate302/eba_players_gp3_plus.csv"
+    "dataset": "SAMPLE/sample_players.csv"
   },
   "files": [
-    "dataset/EBA_Elevate302/eba_players_gp3_plus.csv",
+    "dataset/SAMPLE/sample_players.csv",
     "metadata.yaml",
     "runner.py",
     "schema/sections/buckets.yaml",
@@ -36,7 +36,7 @@
     "weights"
   ],
   "datasets": [
-    "EBA_Elevate302/eba_players_gp3_plus.csv"
+    "SAMPLE/sample_players.csv"
   ],
   "runnable": true
 }
